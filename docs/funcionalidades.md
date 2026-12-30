@@ -9,6 +9,10 @@ A página tem três estados, que são seções do `index.html` mostradas uma de 
 - **Dicas** e o resumo das regras ("Como o Tacta é pontuado?", num `<details>`) são texto fixo do HTML.
 - Se a foto não abre (formato que o navegador não decodifica, como HEIC em alguns navegadores), volta ao início com "Não consegui abrir essa imagem...".
 
+## Rodapé
+
+Visível em todos os estados: o aviso de privacidade da foto e a autoria, com links para o portfólio e para o repositório.
+
 ## Contando
 
 Mostra o spinner enquanto `photo.ts` decodifica e o worker conta. O botão "Nova foto" já aparece; clicar nele descarta a resposta que ainda vai chegar (`requestId`).

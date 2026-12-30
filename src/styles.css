@@ -469,6 +469,9 @@ main {
 .foot p {
   margin: 0;
 }
+.foot a {
+  color: inherit;
+}
 
 @media (max-width: 760px) {
   .result {

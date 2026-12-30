@@ -14,6 +14,11 @@ Não há comando de deploy. O workflow `.github/workflows/deploy.yml` roda a cad
 
 O site fica em <https://robsonbaioco.github.io/tacta_counter/>. Quem tem o app instalado recebe a versão nova na próxima vez que abrir.
 
+## Busca do Google
+
+- O `<head>` do `index.html` tem o título, a descrição, a URL canônica e as tags Open Graph (prévia do link em redes e mensagens). As URLs são absolutas e fixas: se o endereço do site mudar, atualize todas.
+- O `robots.txt` e o `sitemap.xml` ficam no repositório `robsonbaioco.github.io`, porque os buscadores só leem o `robots.txt` na raiz do domínio.
+
 ## Calibrar com fotos novas
 
 O detector foi ajustado com as fotos de `tests/fixtures/`. Para melhorar com mais exemplos:
